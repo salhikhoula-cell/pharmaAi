@@ -8,7 +8,7 @@ PharmaConnect IA est une solution qui connecte les citoyens à la recherche de m
 - fatimazahra m'hani
 - ilham oulali
 - abdelilah rahdouni
-- mohammed boughardou
+- mohammed boughardin
 - khaoula rezzouq
 
 ## 🛠️ Technologies utilisées
